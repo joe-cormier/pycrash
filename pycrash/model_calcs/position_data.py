@@ -20,7 +20,7 @@ def position_data_motion(veh):
     d = m['delta_rad'].to_numpy(dtype=float)    # steer angle at each time step
     cd, sd = np.cos(d), np.sin(d)
     hd, hw = veh.tire_d / 2, veh.tire_w / 2
-    lfy = -1 * (veh.width / 2 - veh.tire_w / 2)  # front wheel centres, lateral
+    lfy = -1 * (veh.width / 2 - veh.tire_w / 2)  # front wheel centers, lateral
     rfy = veh.width / 2 - veh.tire_w / 2
 
     # vehicle frame coordinates for body geometry, tire positions and velocity vector - x components

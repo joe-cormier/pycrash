@@ -256,7 +256,6 @@ class Impact():
                 veh.driver_input = ModelArrays(veh.driver_input)
 
         for i in list(np.arange(1+len(np.arange(0, self.endTime, self.sim_defaults['dt_motion'])))):
-            #print(i)
             for veh in self.vehicles:
                 """ calculate current position of each vehicle """
                 if veh.type.lower() != 'barrier':
