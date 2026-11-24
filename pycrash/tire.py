@@ -34,7 +34,7 @@ def create_tires(
             tire_values = [0, drive, 0, 0]
 
         tire_properties[tire_name] = dict(zip(tire_keys, tire_values))
-        print(f'Tire {tire_name} properties: {tire_properties[tire_name]}')
+        #print(f'Tire {tire_name} properties: {tire_properties[tire_name]}')
 
     return tire_properties
 

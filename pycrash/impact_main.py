@@ -318,6 +318,12 @@ class Impact():
             veh.model.oz_deg = [row * 180 / np.pi for row in veh.model.oz_rad]  # move to separate calc
             veh.model.theta_deg = [row * 180 / np.pi for row in veh.model.theta_rad]  # move to separate calc
             veh.model.beta_deg = [row * 180 / np.pi for row in veh.model.beta_rad]  # move to separate calc
+
+            # vehicle position
+            # pass the arrays directly instead of converting to lists every step
+            #veh.model['Dx'] = veh.init_x_pos + integrate.cumulative_trapezoid(veh.model.Vx, veh.model.t, initial=0)
+            #veh.model['Dy'] = veh.init_y_pos + integrate.cumulative_trapezoid(veh.model.Vy, veh.model.t, initial=0)
+
             # get position data
             veh = position_data_motion(veh)
 
